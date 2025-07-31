@@ -1,0 +1,267 @@
+body{
+    /*voici un commantaire*/
+    font-family: 'manrope', sans-serif ;
+    font-size: 1em;
+    background-color:  #1f2039;
+    color: #f9f8ff;
+}
+
+header,
+footer {
+  background-color: white;
+  
+}
+.class5{
+   text-align: center;
+   margin: 22%;
+
+}
+
+.table{
+    padding-bottom: 100px;
+    text-align: center;
+}
+table {
+  color: white;
+  text-align: center;
+  width: 90%;
+  border-collapse: collapse;
+  
+  margin: auto;
+
+}
+.voir{
+    margin-top:  40px;
+    padding-top: 30px;
+}
+
+
+.class4{
+display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background-color:white ;
+}
+.lien-bords{
+    display: flex;
+}
+.class8:hover{
+    opacity: 0.5;
+    
+}
+.class8{
+    padding-right: 20px;
+    padding-top: 20px;
+}
+
+.class2{
+       background:linear-gradient(#888a8d,#acaeed);
+       border:white;
+       border-radius: 50px;
+       padding: 30px 30px;
+        color: white;
+        display: inline-block;
+        
+}
+
+.class2:hover{
+     text-decoration: none;
+    background:linear-gradient(#696484,#2e18aa);
+}
+
+.class3{
+    border-bottom:1px solid #8e86b5;
+    border-right: 1px solid #8e86b5;
+    padding: 50px;
+}
+
+h1{
+font-size: 3.5em;
+color: #a5b4fc;
+font-family: 'montserrat', sans-serif;
+}
+
+p{
+  font-size: 1.1em;
+
+}
+
+a{
+    color: #242424;
+    text-decoration: none;
+}
+a:hover{
+        text-decoration: underline;
+
+}
+
+
+
+ em{
+    color: #a5b4fc;
+    font-style: normal;
+     
+} 
+
+  .class1{
+        text-align: justify;
+       
+  }
+
+
+
+ul ,h2{
+    margin-top: 30px;
+}
+
+.class6{
+    display: flex;
+    background-color: #1f2039;
+    padding: 0px;
+    margin: 0px;
+}
+
+.class7{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.image{
+    text-align: center;
+    background-color:#f9f8ff ;
+    padding-top:50px ;
+    padding-bottom: 50px;
+  color: black;
+
+}
+.image h2{
+   padding-bottom: 40px;
+}
+
+.cta{
+    display: inline-block;
+}
+
+.paysage{
+      
+    display:grid ;
+    grid-template-columns:250px 250px 250px  ;
+    grid-gap: 15px;
+    background-color: aqua;
+    
+     justify-content: center;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.am{
+    position: relative;
+  
+}
+.am:hover .om{
+      display: flex;
+}
+.om{
+    font-size: 1.5em;
+    display: flex;
+    color: #f9f8ff;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  justify-content: center;
+  align-content: center;
+position: absolute;
+   background-color: rgba(0, 0, 0, 0.7);
+  display: none;
+}
+
+
+.im:hover{
+    opacity: 0.3;
+}
+
+td,
+th {
+  padding: 15px;
+  border: 1px solid #a5b4fc;
+}
+
+td {
+  padding: 80px;
+}
+
+.formulaire{
+    
+    background-color: #1f2039;
+margin: auto;
+width: 80%;
+padding: 100px;
+
+}
+
+input,
+textarea {
+  padding: 15px;
+  border-radius: 3px;
+  border: none;
+}
+.form-nom-email{
+    display: flex;
+    gap: 20px;
+    border-radius: 23;
+}
+form{
+    display: flex;
+    flex-direction:column;
+}
+.nom-email{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 100px;
+
+}
+
+ .formulaire h2 {
+  color: #a5b4fc;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+
+input[type='submit'] {
+  width: 200px;
+  height: 35px;
+  margin: auto;
+  margin-top: 3%;
+  text-align: center;
+ 
+}
+label{
+    margin-bottom: 10px;
+}
+.soumettre{
+    text-align: center;
+}
+.section1{
+    margin: 10%;
+}
+h1,h2{
+   font-size: 2em;
+}
+@media screen and (max-width:996px) {
+    .portfolio-section-photos ,.textarea .form-nom-email,.class6,.paysage,.section1,.image{
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+    header .class4 ,header .lien-bords{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+}
